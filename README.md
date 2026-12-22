@@ -1,30 +1,8 @@
 ## Hi, I'm Anand Raj
 
-I'm a final-year Information Technology student at Chandigarh University, graduating in June 2027. Most of my work is backend development in Java and Spring Boot. I enjoy the parts users never see: schema design, access control, tests and CI pipelines.
+ I enjoy the parts users never see: schema design, access control, tests and CI pipelines.
 
-I'm looking for Software Engineer and Java Backend roles starting in 2027.
 
-### Currently
-
-- Building the Spring Boot backend of **CareerPilot**, a job application platform (week 1 of a 10-week plan is done)
-- Learning to build with LLM APIs in Python and logging every day of it in [AI-Engineer](https://github.com/workanand28/AI-Engineer)
-
-### Projects
-
-**[MoneyX](https://github.com/workanand28/MoneyX)** · [live app](https://money-x-five.vercel.app)<br>
-Expense tracking and bill splitting for flatmates. Next.js, TypeScript, PostgreSQL, Prisma, Supabase.
-- Splits bills equally, by item, by shares or by percentage, with amounts stored as integer paise
-- 22-table schema and 33 API routes, each with ownership checks. Money updates run in serializable transactions
-- Works offline as a PWA. CI fails the build if test coverage drops below 80%
-
-**[CareerPilot](https://github.com/workanand28/CareerPilot)**<br>
-Backend for a job application platform. Java 21, Spring Boot, Spring Security, PostgreSQL, Flyway.
-- Stateless OAuth2 resource server that validates JWTs
-- PostgreSQL row-level security keeps each workspace's data apart
-- 48-table schema with Flyway migrations and 97 JUnit tests that run on every push
-
-**[Expense Tracker API](https://github.com/workanand28/expense-tracker-backend)**<br>
-REST API in Spring Boot and MongoDB with pagination, multi-filter search, request validation and a global error handler. Tested with JUnit 5, Mockito and MockMvc.
 
 ### Tech I use
 
