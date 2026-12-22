@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="515" viewBox="0 0 1000 515" role="img" aria-label="Terminal card. Role: Backend Developer. Focus: REST APIs, schema design, access control. Core: Java, Spring Boot, PostgreSQL. Also: TypeScript, Next.js, Python. Testing: JUnit 5, Mockito, Playwright, Vitest. DevOps: GitHub Actions, Docker, AWS. Learning: building with LLM APIs. Open to Software Engineer roles.">
+<defs>
+  <linearGradient id="term" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#161b22"/><stop offset="1" stop-color="#0d1117"/>
+  </linearGradient>
+  <clipPath id="cmd">
+    <rect x="0" y="62" height="26" width="0">
+      <animate attributeName="width" from="0" to="1000" begin=".35s" dur=".9s" fill="freeze"/>
+    </rect>
+  </clipPath>
+</defs>
+<style>
+  .mono { font-family: 'JetBrains Mono','Cascadia Code','Fira Code',Consolas,'SF Mono',Menlo,monospace; }
+  .sans { font-family: 'Segoe UI',Inter,-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif; }
+  .fade { opacity: 0; animation: fadeIn .45s ease-out forwards; }
+  .rise { opacity: 0; animation: rise .6s cubic-bezier(.2,.7,.2,1) forwards; }
+  .blink { animation: blink 1.05s step-end infinite; }
+  @keyframes fadeIn { to { opacity: 1; } }
+  @keyframes rise { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+  @keyframes blink { 50% { opacity: 0; } }
+
+  .steam { animation: steam 3.2s ease-in-out infinite; }
+  .steam2 { animation: steam 3.2s ease-in-out 1.6s infinite; }
+  @keyframes steam {
+    0% { opacity: 0; transform: translateY(8px); }
+    40% { opacity: .75; }
+    100% { opacity: 0; transform: translateY(-10px); }
+  }
+</style>
+<rect x=".5" y=".5" width="999" height="514" rx="14" fill="url(#term)" stroke="#30363d"/>
+
+  <circle cx="22" cy="20" r="6" fill="#ff5f57"/>
+  <circle cx="42" cy="20" r="6" fill="#febc2e"/>
+  <circle cx="62" cy="20" r="6" fill="#28c840"/>
+  <text x="500" y="25" text-anchor="middle" class="mono" font-size="13" fill="#8b949e">anand@github: ~</text>
+  <line x1="0" y1="40" x2="1000" y2="40" stroke="#30363d"/>
+
+<g class="mono" font-size="15" xml:space="preserve">
+  <text x="28" y="80" clip-path="url(#cmd)"><tspan fill="#3fb950" font-weight="700">anand@github</tspan><tspan fill="#e6edf3">:</tspan><tspan fill="#79c0ff">~</tspan><tspan fill="#e6edf3">$ neofetch</tspan></text>
+
+  <g fill="#8b949e" class="steam">
+    <text x="46" y="160">      (   (   (</text>
+    <text x="46" y="183">       )   )   )</text>
+    <text x="46" y="206">      (   (   (</text>
+  </g>
+  <g fill="#f89820" class="fade" style="animation-delay:1.2s">
+    <text x="46" y="229">    .-------------.</text>
+    <text x="46" y="252">    |             |---.</text>
+    <text x="46" y="275">    |  { java }   |   |</text>
+    <text x="46" y="298">    |             |   |</text>
+    <text x="46" y="321">    |             |---&#x27;</text>
+    <text x="46" y="344">     \           /</text>
+    <text x="46" y="367">      &#x27;---------&#x27;</text>
+    <text x="46" y="390">  ~~~~~~~~~~~~~~~~~~~~~</text>
+  </g>
+
+    <text x="330" y="118" class="fade" style="animation-delay:1.35s"><tspan fill="#3fb950" font-weight="700">anand</tspan><tspan fill="#e6edf3">@</tspan><tspan fill="#39c5cf" font-weight="700">github</tspan></text>
+  <text x="330" y="141" class="fade" style="animation-delay:1.42s"><tspan fill="#484f58">──────────────────────────────────</tspan></text>
+  <text x="330" y="164" class="fade" style="animation-delay:1.49s"><tspan fill="#7ee787" font-weight="700">Role</tspan><tspan fill="#484f58"> ........ </tspan><tspan fill="#e6edf3">Backend Developer</tspan></text>
+  <text x="330" y="187" class="fade" style="animation-delay:1.56s"><tspan fill="#7ee787" font-weight="700">Focus</tspan><tspan fill="#484f58"> ....... </tspan><tspan fill="#e6edf3">REST APIs, schema design, access control</tspan></text>
+  <text x="330" y="210" class="fade" style="animation-delay:1.63s"><tspan fill="#7ee787" font-weight="700">Core</tspan><tspan fill="#484f58"> ........ </tspan><tspan fill="#e6edf3">Java · Spring Boot · PostgreSQL</tspan></text>
+  <text x="330" y="233" class="fade" style="animation-delay:1.70s"><tspan fill="#7ee787" font-weight="700">Also</tspan><tspan fill="#484f58"> ........ </tspan><tspan fill="#e6edf3">TypeScript · Next.js · Python</tspan></text>
+  <text x="330" y="256" class="fade" style="animation-delay:1.77s"><tspan fill="#7ee787" font-weight="700">Testing</tspan><tspan fill="#484f58"> ..... </tspan><tspan fill="#e6edf3">JUnit 5 · Mockito · Playwright · Vitest</tspan></text>
+  <text x="330" y="279" class="fade" style="animation-delay:1.84s"><tspan fill="#7ee787" font-weight="700">DevOps</tspan><tspan fill="#484f58"> ...... </tspan><tspan fill="#e6edf3">GitHub Actions · Docker · AWS</tspan></text>
+  <text x="330" y="302" class="fade" style="animation-delay:1.91s"><tspan fill="#7ee787" font-weight="700">Editor</tspan><tspan fill="#484f58"> ...... </tspan><tspan fill="#e6edf3">IntelliJ IDEA · VS Code</tspan></text>
+  <text x="330" y="325" class="fade" style="animation-delay:1.98s"><tspan fill="#7ee787" font-weight="700">Learning</tspan><tspan fill="#484f58"> .... </tspan><tspan fill="#e6edf3">Building with LLM APIs</tspan></text>
+  <text x="330" y="348" class="fade" style="animation-delay:2.05s"><tspan fill="#7ee787" font-weight="700">Status</tspan><tspan fill="#484f58"> ...... </tspan><tspan fill="#e6edf3">Open to Software Engineer roles</tspan></text>
+  <text x="330" y="394" class="fade" style="animation-delay:2.19s"><tspan fill="#7ee787" font-weight="700">Motto</tspan><tspan fill="#484f58"> ....... </tspan><tspan fill="#e3b341">&quot;If it isn&#x27;t tested, it isn&#x27;t done.&quot;</tspan></text>
+  <g class="fade" style="animation-delay:2.33s"><rect x="330" y="425" width="26" height="18" rx="3" fill="#484f58"/><rect x="360" y="425" width="26" height="18" rx="3" fill="#ff7b72"/><rect x="390" y="425" width="26" height="18" rx="3" fill="#3fb950"/><rect x="420" y="425" width="26" height="18" rx="3" fill="#e3b341"/><rect x="450" y="425" width="26" height="18" rx="3" fill="#79c0ff"/><rect x="480" y="425" width="26" height="18" rx="3" fill="#d2a8ff"/><rect x="510" y="425" width="26" height="18" rx="3" fill="#39c5cf"/><rect x="540" y="425" width="26" height="18" rx="3" fill="#e6edf3"/></g>
+
+  <g class="fade" style="animation-delay:2.60s">
+    <text x="28" y="481"><tspan fill="#3fb950" font-weight="700">anand@github</tspan><tspan fill="#e6edf3">:</tspan><tspan fill="#79c0ff">~</tspan><tspan fill="#e6edf3">$</tspan></text>
+  </g>
+  <rect x="164" y="467" width="9" height="18" fill="#3fb950" opacity="0" class="blink">
+    <set attributeName="opacity" to="1" begin="2.60s"/>
+  </rect>
+</g>
+</svg>
