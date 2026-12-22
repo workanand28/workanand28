@@ -1,79 +1,80 @@
+<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0d1117,100:2ea043&text=Anand%20Raj&fontSize=64&fontColor=ffffff&fontAlignY=36&desc=Backend%20Developer%20%C2%B7%20Java%20%C2%B7%20Spring%20Boot%20%C2%B7%20PostgreSQL&descSize=20&descAlignY=56&animation=fadeIn&section=header" width="100%" alt="Anand Raj, Backend Developer" />
+
 <div align="center">
 
-# Anand Raj
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=2800&pause=900&color=2EA043&center=true&vCenter=true&width=600&height=40&lines=REST+APIs+%C2%B7+Spring+Security+%C2%B7+PostgreSQL;Schema+first.+Endpoints+second.;If+it+isn't+tested%2C+it+isn't+done.;Open+to+Software+Engineer+roles" alt="Typing intro" />
 
-**Java Backend Developer** · Final-year B.E. Information Technology, Chandigarh University (2027)
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/anand-raj-260039290/)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:work.anand28@gmail.com)
-[![Open to work](https://img.shields.io/badge/Open_to-2027_SWE_%26_Backend_roles-2EA44F?style=for-the-badge)](https://www.linkedin.com/in/anand-raj-260039290/)
+<a href="https://www.linkedin.com/in/anand-raj-260039290/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="mailto:work.anand28@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 
 </div>
 
-## About me
+## <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f44b/512.gif" width="30" /> `> whoami`
 
-I build backend systems in Java and Spring Boot. I care most about the parts users never see: schema design, access control, tests and CI pipelines.
+```java
+public class AnandRaj {
 
-Right now I'm building the backend of **CareerPilot**, a job application platform, and learning to build with LLM APIs in [AI-Engineer](https://github.com/workanand28/AI-Engineer).
+    String role        = "Backend Developer";
+    String[] languages = { "Java", "SQL", "TypeScript", "Python" };
+    String[] backend   = { "Spring Boot", "Spring Security", "JPA", "REST APIs" };
+    String[] databases = { "PostgreSQL", "MySQL", "MongoDB" };
 
-## Featured projects
+    String[] careAbout = {
+        "clean database schemas",
+        "access checks on every route",
+        "tests that catch bugs before users do",
+        "CI that blocks a bad build"
+    };
+
+    String learningNow  = "Building with LLM APIs";
+    boolean openToWork  = true;
+
+    String motto() {
+        return "If it isn't tested, it isn't done.";
+    }
+}
+```
+
+## <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f4bb/512.gif" width="30" /> Tech stack
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=java,spring,postgres,mysql,mongodb,prisma,ts,js,py,nodejs,express,nextjs,react,tailwind,aws,docker,githubactions,git,maven,postman,idea&perline=7&theme=dark" alt="Java, Spring Boot, PostgreSQL, MySQL, MongoDB, Prisma, TypeScript, JavaScript, Python, Node.js, Express, Next.js, React, Tailwind CSS, AWS, Docker, GitHub Actions, Git, Maven, Postman, IntelliJ IDEA" />
+
+</div>
+
+## <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f525/512.gif" width="30" /> GitHub activity
+
+<div align="center">
+
+<img height="180" src="https://streak-stats.demolab.com?user=workanand28&background=0D1117&border=30363D&ring=2EA043&fire=2EA043&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=2EA043&sideLabels=C9D1D9&dates=8B949E" alt="GitHub streak" />
+
+</div>
+
+## <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f3c6/512.gif" width="30" /> Highlights
+
+<div align="center">
 
 <table>
 <tr>
-<td width="50%" valign="top">
-
-### [MoneyX](https://github.com/workanand28/MoneyX)
-
-Expense tracking and bill splitting for flatmates<br>
-[**Live app →**](https://money-x-five.vercel.app)
-
-- Equal, item-wise, share and percentage splits, stored as integer paise
-- 22-table schema and 33 API routes with ownership checks
-- Serializable transactions for every money update
-- Installable PWA that works offline
-- CI fails the build under 80% test coverage
-
-`Next.js` `TypeScript` `PostgreSQL` `Prisma` `Supabase`
-
+<td align="center" width="33%">
+<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f680/512.gif" width="44" /><br>
+<b>National Finalist</b><br>
+<sub>Build With India Hackathon<br>Top 200 of 25,000+ teams</sub>
 </td>
-<td width="50%" valign="top">
-
-### [CareerPilot](https://github.com/workanand28/CareerPilot)
-
-Backend for a job application platform<br>
-*In progress*
-
-- Stateless OAuth2 resource server that validates JWTs
-- PostgreSQL row-level security keeps each workspace apart
-- 48-table schema managed with Flyway migrations
-- 97 JUnit tests run in GitHub Actions on every push
-- One JSON error format with a trace ID on every response
-
-`Java 21` `Spring Boot` `Spring Security` `PostgreSQL` `Flyway`
-
+<td align="center" width="33%">
+<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f4a1/512.gif" width="44" /><br>
+<b>Research Paper</b><br>
+<sub>Presented at ICCWN 2026<br>IEEE Maharashtra Section</sub>
+</td>
+<td align="center" width="33%">
+<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/2b50/512.gif" width="44" /><br>
+<b>CodeChef 3-Star</b><br>
+<sub>Peak rating 1600+<br>500+ problems solved</sub>
 </td>
 </tr>
 </table>
 
-### More backend work
+</div>
 
-| Project | What it does | Stack |
-|---|---|---|
-| [Expense Tracker API](https://github.com/workanand28/expense-tracker-backend) | REST API with pagination, multi-filter search, validation and a global error handler. Tested with JUnit 5, Mockito and MockMvc | Spring Boot, MongoDB |
-| [Student Management System v2](https://github.com/workanand28/Student-Management-System-v2) | REST API for student records with validation, name search, pagination and sorting | Spring Boot, MongoDB |
-
-## Tech stack
-
-<table>
-<tr><td><b>Languages</b></td><td><img src="https://skillicons.dev/icons?i=java,ts,js,py&theme=dark" alt="Java, TypeScript, JavaScript, Python" /></td></tr>
-<tr><td><b>Backend</b></td><td><img src="https://skillicons.dev/icons?i=spring,nodejs,express&theme=dark" alt="Spring Boot, Node.js, Express" /></td></tr>
-<tr><td><b>Databases</b></td><td><img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,prisma&theme=dark" alt="PostgreSQL, MySQL, MongoDB, Prisma" /></td></tr>
-<tr><td><b>Frontend</b></td><td><img src="https://skillicons.dev/icons?i=nextjs,react,tailwind&theme=dark" alt="Next.js, React, Tailwind CSS" /></td></tr>
-<tr><td><b>Cloud & tools</b></td><td><img src="https://skillicons.dev/icons?i=aws,docker,githubactions,git,maven,postman,idea&theme=dark" alt="AWS, Docker, GitHub Actions, Git, Maven, Postman, IntelliJ IDEA" /></td></tr>
-</table>
-
-## Achievements
-
-- 🏆 **National finalist, Build With India Hackathon.** Top 200 of 25,000+ teams, with the finals at Google's office
-- 📄 **Paper presented at ICCWN 2026** (IEEE Maharashtra Section) on SafeLink, an IoT wearable for women's safety
-- ⭐ **Highest CodeChef rating 1600+ (3-star)**, with 500+ problems solved
+<img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:2ea043,100:0d1117&section=footer" width="100%" alt="" />
