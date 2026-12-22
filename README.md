@@ -57,17 +57,17 @@ public class AnandRaj {
 
 <table>
 <tr>
-<td align="center" width="33%">
+<td align="center" width="240">
 <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f680/512.gif" width="44" /><br>
 <b>National Finalist</b><br>
 <sub>Build With India Hackathon<br>Top 200 of 25,000+ teams</sub>
 </td>
-<td align="center" width="33%">
+<td align="center" width="240">
 <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f4a1/512.gif" width="44" /><br>
 <b>Research Paper</b><br>
 <sub>Presented at ICCWN 2026<br>IEEE Maharashtra Section</sub>
 </td>
-<td align="center" width="33%">
+<td align="center" width="240">
 <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/2b50/512.gif" width="44" /><br>
 <b>CodeChef 3-Star</b><br>
 <sub>Peak rating 1600+<br>500+ problems solved</sub>
