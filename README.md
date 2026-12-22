@@ -6,6 +6,7 @@
 
 <a href="https://www.linkedin.com/in/anand-raj-260039290/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="mailto:work.anand28@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://leetcode.com/u/bloom_coder/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
 
 </div>
 
@@ -43,11 +44,12 @@ public class AnandRaj {
 
 </div>
 
-## <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f525/512.gif" width="30" /> GitHub activity
+## <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f525/512.gif" width="30" /> Coding activity
 
 <div align="center">
 
-<img height="180" src="https://streak-stats.demolab.com?user=workanand28&background=0D1117&border=30363D&ring=2EA043&fire=2EA043&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=2EA043&sideLabels=C9D1D9&dates=8B949E" alt="GitHub streak" />
+<img height="155" src="https://streak-stats.demolab.com?user=workanand28&background=0D1117&border=30363D&ring=2EA043&fire=2EA043&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=2EA043&sideLabels=C9D1D9&dates=8B949E" alt="GitHub streak" />
+<a href="https://leetcode.com/u/bloom_coder/"><img height="155" src="https://leetcard.jacoblin.cool/bloom_coder?theme=dark&font=Inter&colors=0d1117,30363d,ffffff,8b949e,ffa116,2cbb5d,ffc01e,ef4743" alt="LeetCode stats" /></a>
 
 </div>
 
